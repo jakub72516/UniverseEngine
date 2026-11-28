@@ -1,0 +1,13 @@
+[package]
+name = "ue-client"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Client library for the Universe Engine HTTP API"
+
+[dependencies]
+ue-core.workspace = true
+ue-runtime.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true

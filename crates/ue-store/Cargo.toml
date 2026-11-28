@@ -1,0 +1,17 @@
+[package]
+name = "ue-store"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Durable append-only event history and snapshot store"
+
+[dependencies]
+ue-core.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+hex.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true

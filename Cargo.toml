@@ -1,0 +1,50 @@
+[workspace]
+resolver = "2"
+members = [
+  "crates/ue-core",
+  "crates/ue-engine-ffi",
+  "crates/ue-store",
+  "crates/ue-verifier",
+  "crates/ue-runtime",
+  "crates/ue-api",
+  "crates/ue-cli",
+  "crates/ue-worker",
+  "crates/ue-client",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+
+[workspace.dependencies]
+anyhow = "1"
+axum = "0.8"
+clap = { version = "4", features = ["derive", "env"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["float_roundtrip"] }
+sha2 = "0.10"
+thiserror = "2"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "net", "time", "sync", "signal", "fs"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+hex = "0.4"
+tempfile = "3"
+
+ue-core = { path = "crates/ue-core" }
+ue-engine-ffi = { path = "crates/ue-engine-ffi" }
+ue-store = { path = "crates/ue-store" }
+ue-verifier = { path = "crates/ue-verifier" }
+ue-runtime = { path = "crates/ue-runtime" }
+ue-client = { path = "crates/ue-client" }
+ue-worker = { path = "crates/ue-worker" }
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+debug = 1
+
+[profile.bench]
+opt-level = 3
+lto = "thin"

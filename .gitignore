@@ -1,0 +1,14 @@
+/target
+**/*.rs.bk
+/engine/build
+/benchmark-data
+/data
+/.ue
+*.pdb
+*.ilk
+*.obj
+*.lib
+*.exp
+.idea/
+.vscode/
+node_modules/

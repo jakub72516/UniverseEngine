@@ -1,0 +1,19 @@
+[package]
+name = "ue-runtime"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "World lifecycle, scheduling, branches, agents and cluster coordination"
+
+[dependencies]
+ue-core.workspace = true
+ue-engine-ffi.workspace = true
+ue-store.workspace = true
+ue-verifier.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true

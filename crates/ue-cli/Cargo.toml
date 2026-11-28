@@ -1,0 +1,19 @@
+[package]
+name = "ue-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Command line tools for the Universe Engine"
+
+[dependencies]
+ue-core.workspace = true
+ue-engine-ffi.workspace = true
+ue-store.workspace = true
+ue-verifier.workspace = true
+ue-runtime.workspace = true
+ue-client.workspace = true
+ue-worker.workspace = true
+clap.workspace = true
+anyhow.workspace = true
+serde.workspace = true
+serde_json.workspace = true
